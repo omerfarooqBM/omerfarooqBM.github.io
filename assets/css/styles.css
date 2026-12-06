@@ -115,9 +115,35 @@ h3 { margin: 0; font: 700 19px/1.3 var(--display) }
 
 .contact-row { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; padding: 28px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line) }
 .email { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-width: 0 }
-.email .label { font: 600 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
+.label { font: 600 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
 .email a { font: 700 clamp(18px, 2.4vw, 24px) var(--display); color: var(--ink); text-decoration: none; overflow-wrap: anywhere }
 .links { display: flex; flex-wrap: wrap; gap: 10px }
+
+.support { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 20px; align-items: start }
+.support-card { display: grid; gap: 12px; padding: 28px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line) }
+.support-card p { margin: 0; color: var(--ink2) }
+.support-card .btn { justify-self: start; margin-top: 6px }
+.support-card > .label { margin-top: 6px }
+.steps { margin: 0; padding-left: 20px; color: var(--ink2); font-size: 15px; display: grid; gap: 4px }
+.coins { margin-top: 6px }
+.coin { border-top: 1px solid var(--line) }
+.coin summary { cursor: pointer; padding: 14px 0; font: 700 16px var(--display) }
+.coin-body { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px 24px; padding: 2px 0 20px }
+.coin-body img { flex: none; width: 176px; height: 176px; border-radius: 12px; border: 1px solid var(--line) }
+.coin-info { flex: 1 1 260px; min-width: 0; display: grid; gap: 10px }
+.coin-info b { color: var(--ink) }
+.support .hint { font-size: 14px; color: var(--muted) }
+.coins + .hint { padding-top: 14px; border-top: 1px solid var(--line) }
+.copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px }
+.copy-row .label { flex-basis: 100% }
+.copy-row code { font: 500 13px var(--mono); padding: 6px 10px; border-radius: 8px; background: var(--surface2); border: 1px solid var(--line); color: var(--ink); overflow-wrap: anywhere }
+.coin .status { font-size: 14px; color: var(--muted) }
+.coin .status:empty { display: none }
+.coin .status.watching::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--accent); vertical-align: middle; animation: pulse 1.4s ease-in-out infinite }
+.coin .status.thanks { padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, #22a55b 16%, var(--surface)); color: color-mix(in srgb, #22a55b 60%, var(--ink)); font-weight: 600; animation: pop .35s ease-out }
+.coin .status.thanks::before { content: "\2665"; margin-right: 8px }
+@keyframes pulse { 50% { opacity: .2 } }
+@keyframes pop { from { opacity: 0; transform: scale(.95) } }
 
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 28px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px }
 .foot p { margin: 0 }
@@ -145,6 +171,7 @@ dialog::backdrop { background: rgba(5, 9, 18, .7); backdrop-filter: blur(4px) }
   .services { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .service, .service:nth-child(n + 4) { grid-column: span 1 }
   .service:last-child { grid-column: span 2 }
+  .support { grid-template-columns: 1fr }
 }
 @media (max-width: 680px) {
   .nav nav { display: none }
@@ -155,8 +182,10 @@ dialog::backdrop { background: rgba(5, 9, 18, .7); backdrop-filter: blur(4px) }
   .process { grid-template-columns: 1fr }
   .stack > div { grid-template-columns: 1fr; gap: 10px }
   .block { padding-block: 56px }
+  .support-card { padding: 22px }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto }
   .btn, .project-open { transition: none }
+  .coin .status.watching::before, .coin .status.thanks { animation: none }
 }

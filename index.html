@@ -28,7 +28,7 @@
   <div class="nav-inner">
     <a class="brand" href="#top" aria-label="Omer Farooq, home"><span class="mono">OF</span><span>Omer Farooq</span></a>
     <nav aria-label="Sections">
-      <a href="#work">Work</a><a href="#services">Services</a><a href="#stack">Stack</a><a href="#activity">Activity</a><a href="#contact">Contact</a>
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#stack">Stack</a><a href="#activity">Activity</a><a href="#contact">Contact</a><a href="#support">Support</a>
     </nav>
     <button class="theme" type="button" id="theme-toggle" aria-label="Switch colour theme"><span aria-hidden="true">◐</span></button>
   </div>
@@ -244,6 +244,77 @@
     </div>
   </div>
 </section>
+
+<section class="block" id="support" aria-labelledby="support-title">
+  <div class="block-head">
+    <p class="kicker">Support</p>
+    <h2 id="support-title">Treat me to a coffee</h2>
+    <p>If something I built or shared helped you, you can say thanks with a small tip. It's never expected, and always appreciated.</p>
+  </div>
+  <div class="support">
+    <div class="support-card">
+      <span class="tag">Card</span>
+      <h3>Coffee on Gumroad</h3>
+      <p>Pay by card through Gumroad. You choose the amount.</p>
+      <a class="btn primary" href="https://6100536619732.gumroad.com/coffee" rel="noopener">Treat me to a coffee</a>
+    </div>
+    <div class="support-card">
+      <span class="tag">Crypto</span>
+      <h3>Send Bitcoin or USDT</h3>
+      <p>Tip from any crypto wallet or exchange app. This page says thank you as soon as your tip arrives.</p>
+      <p class="label">How to send</p>
+      <ol class="steps">
+        <li>Open a coin below to see its QR code and address.</li>
+        <li>In your wallet or exchange app, tap Send (exchanges often call it Withdraw) and pick the same coin.</li>
+        <li>Scan the QR code, or paste the address. Check that the first and last 4 characters match.</li>
+        <li>Pick the network shown in the box. If your app doesn't have it, choose another coin.</li>
+        <li>Enter the amount, check the fee, and confirm. Leave any memo or tag field empty.</li>
+        <li>Keep this page open. The box will say thank you as soon as your tip arrives.</li>
+      </ol>
+      <div class="coins">
+        <details class="coin" name="coin" data-chain="bitcoin" data-address="16oZYuCfEmMwFXMfZgyePMTusSEVBTNcDm">
+          <summary>Bitcoin</summary>
+          <div class="coin-body">
+            <img src="assets/img/support/bitcoin.svg" alt="QR code for the Bitcoin address" width="176" height="176" loading="lazy">
+            <div class="coin-info">
+              <p>Coin: <b>Bitcoin (BTC)</b><br>Network: <b>Bitcoin</b></p>
+              <p class="hint">Coins sent on any other network can be lost for good.</p>
+              <div class="copy-row"><span class="label">Address</span><code>16oZYuCfEmMwFXMfZgyePMTusSEVBTNcDm</code><button class="btn small copy" type="button">Copy</button></div>
+              <p class="status" role="status"></p>
+            </div>
+          </div>
+        </details>
+        <details class="coin" name="coin" data-chain="tron" data-address="TYHgaxxTWqnKGJtJecNELJE9S1DR3EP4Mu">
+          <summary>USDT on TRON (TRC20)</summary>
+          <div class="coin-body">
+            <img src="assets/img/support/usdt-trc20.svg" alt="QR code for the USDT on TRON (TRC20) address" width="176" height="176" loading="lazy">
+            <div class="coin-info">
+              <p>Coin: <b>USDT</b><br>Network: <b>TRON (TRC20)</b></p>
+              <p class="hint">Some apps call this network TRX or Tron. Sending from a wallet app, not an exchange? Keep a little TRX in it to pay the network fee.</p>
+              <p class="hint">Coins sent on any other network can be lost for good.</p>
+              <div class="copy-row"><span class="label">Address</span><code>TYHgaxxTWqnKGJtJecNELJE9S1DR3EP4Mu</code><button class="btn small copy" type="button">Copy</button></div>
+              <p class="status" role="status"></p>
+            </div>
+          </div>
+        </details>
+        <details class="coin" name="coin" data-chain="bsc" data-address="0xa7088d00891cc70d402e6d609d6af8b542d9b18a">
+          <summary>USDT on BNB Smart Chain (BEP20)</summary>
+          <div class="coin-body">
+            <img src="assets/img/support/usdt-bep20.svg" alt="QR code for the USDT on BNB Smart Chain (BEP20) address" width="176" height="176" loading="lazy">
+            <div class="coin-info">
+              <p>Coin: <b>USDT</b><br>Network: <b>BNB Smart Chain (BEP20)</b></p>
+              <p class="hint">Some apps call this network BSC. Don't pick Ethereum (ERC20). Sending from a wallet app, not an exchange? Keep a little BNB in it to pay the network fee.</p>
+              <p class="hint">Coins sent on any other network can be lost for good.</p>
+              <div class="copy-row"><span class="label">Address</span><code>0xa7088d00891cc70d402e6d609d6af8b542d9b18a</code><button class="btn small copy" type="button">Copy</button></div>
+              <p class="status" role="status"></p>
+            </div>
+          </div>
+        </details>
+      </div>
+      <p class="hint">Still waiting? Exchanges can take a few minutes to send. Some also move payments between their own customers privately, where this page can't see them, but those tips still arrive. To spot your tip, this page asks public blockchain services (mempool.space, TronGrid, PublicNode and 1RPC) while a coin box is open.</p>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="foot">
@@ -268,5 +339,6 @@
 
 <script>window.PROJECTS = {"jawabo":{"title":"Jawabo: AI WhatsApp front desk","label":"AI agent","role":"AI and full-stack development","description":"A WhatsApp front desk for clinics, restaurants, academies and salons. Customers message the business and a Claude-powered agent answers from the business's own data. Runs on self-hosted n8n, PostgreSQL and nginx in Docker, with a Next.js site and live demo.","skills":["AI Agent Development","n8n","Claude","PostgreSQL","Next.js"],"image":"assets/img/projects/jawabo.png"},"pakka-cv":{"title":"Pakka CV: AI CV writer, Urdu to English","label":"Generative AI","role":"Product, AI and full-stack development","description":"Job seekers type their details in Urdu, Roman Urdu or English and get a professional English CV for jobs in the Gulf and Pakistan. Free watermarked preview, edits in plain words, local wallet payments and a Telegram approval flow. Next.js and Claude.","skills":["Generative AI","Prompt Engineering","Next.js","TypeScript","Claude"],"image":"assets/img/projects/pakka-cv.png"},"recruiter-ai":{"title":"Recruiter AI: chat with résumés","label":"Document AI","role":"AI and full-stack development","description":"A web app for recruiters: drag in candidate résumés as PDFs and ask about skills, experience and fit in plain language. Google Gemini reads the documents and answers in a chat interface. Built with Next.js, TypeScript and MongoDB.","skills":["Google Gemini","Data Extraction","Next.js","TypeScript","MongoDB"],"image":"assets/img/projects/recruiter-ai.png"},"bg-removal":{"title":"Background-removal API","label":"ML service","role":"Machine learning and backend development","description":"An image API that removes backgrounds in one request. Built in Python with FastAPI and rembg, plus a PyTorch and Hugging Face Transformers version for higher-quality cut-outs, packaged as Docker containers ready to deploy.","skills":["Python","FastAPI","PyTorch","Computer Vision","Docker"],"image":"assets/img/projects/bg-removal.png"},"sports-platform":{"title":"Sports community platform","label":"Full-stack","role":"Full-stack and mobile development","description":"A sports community with a Next.js web app, an Expo mobile app and an admin panel. Members get a feed, profiles and paid membership tiers; admins manage users, tiers and activity. Express and Prisma API on PostgreSQL, Stripe billing, two-language UI.","skills":["Next.js","React Native","Prisma","Stripe","PostgreSQL"],"image":"assets/img/projects/sports-platform.png"},"apprentice-tracker":{"title":"Apprentice training tracker","label":"Web app","role":"Full-stack development","description":"A web app that runs a salon group's 90-day apprentice programme: daily service logs, weekly reviews, skills-passport sign-offs with photo and PDF evidence, and the final readiness decision. One Next.js app with PostgreSQL, deployed with Docker.","skills":["Next.js","PostgreSQL","TypeScript","Docker","Full-Stack Development"],"image":"assets/img/projects/apprentice-tracker.png"},"saas-starter":{"title":"SaaS starter with Paddle billing","label":"SaaS","role":"Product and full-stack development","description":"A production-ready Next.js starter for paid web apps: accounts, Paddle payments as Merchant of Record, free-tier limits, usage metering, transactional emails, legal pages and a landing page. Includes a complete example product, a QR code tool.","skills":["Next.js","TypeScript","SaaS Development","Payment Integration","Full-Stack Development"],"image":"assets/img/projects/saas-starter.png"},"apparel-designer":{"title":"3D apparel designer","label":"3D web","role":"Frontend development","description":"A browser-based apparel designer: customers add text, images, halftone effects and QR codes on layers, then check the result on a live 3D shirt before ordering. Works on desktop and mobile with undo and redo. React, Three.js, Framer Motion, Zustand.","skills":["React","Three.js","TypeScript","Front-End Development","UX/UI Design"],"image":"assets/img/projects/apparel-designer.png"}};</script>
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/support.js" defer></script>
 </body>
 </html>
